@@ -1,0 +1,106 @@
+name: welcome_boats
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# Flutter Project Created With Flutter V 3.41.4 & dart sdk sdk: ^3.11.1
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shimmer: ^3.0.0
+  get: ^4.7.3
+  dio: ^5.9.2
+  shared_preferences: ^2.5.5
+  intl: ^0.20.2
+  url_launcher: ^6.3.2
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # The "flutter_lints" package below contains a set of recommended lints to
+  flutter_lints: ^6.0.0
+
+
+# The following section is specific to Flutter packages.
+flutter:
+  # To add assets to your application, add an assets section, like this:
+  uses-material-design: true
+  assets:
+    - assets/images/
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/inter/inter_font.ttf
+        - asset: assets/fonts/inter/InterDisplay-Bold.ttf
+        - asset: assets/fonts/inter/InterDisplay-Medium.ttf
+        - asset: assets/fonts/inter/InterDisplay-SemiBold.ttf
+
+# ============================================
+# FLUTTER NATIVE SPLASH CONFIGURATION
+# ============================================
+flutter_native_splash:
+  # ============================================
+  # COMMON SETTINGS
+  # ============================================
+
+  # Black background for all platforms
+  color: "#000000"
+
+  # Hide notification bar on Android
+  fullscreen: true
+
+  # ============================================
+  # ANDROID SETTINGS (Pre-Android 12)
+  # ============================================
+
+  # Use square image for Android to prevent stretching
+  image: assets/logo/logo_native_splash_android.png
+
+  # Center alignment
+  android_gravity: center
+
+
+  # ============================================
+  # iOS SETTINGS
+  # ============================================
+
+  # Use your current image (works perfectly)
+  image_ios: assets/logo/logo_native_splash.png
+
+  # Center alignment
+  ios_content_mode: center
+
+  # ============================================
+  # ANDROID 12+ SETTINGS
+  # ============================================
+
+  android_12:
+    # Black background
+    color: "#000000"
+
+    # Use square image
+    image: assets/logo/logo_native_splash_android.png
+
+    # Black background behind icon
+    icon_background_color: "#000000"
+
+    # Branding image (optional - shows at bottom)
+    # branding: assets/logo/logo_native_splash_android.png
+
+  # ============================================
+  # WEB SETTINGS (Optional)
+  # ============================================
+
+  color_web: "#000000"
+  image_web: assets/logo/logo_native_splash.png
+  web_image_mode: center
